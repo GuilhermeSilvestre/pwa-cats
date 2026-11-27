@@ -52,6 +52,12 @@
       "nome": "Areia fina",
       "quantidade": "10kg",
       "inicio": "08/10/2026",
+      "fim": "25/11/2026"
+    },
+    {
+      "nome": "Areia fina",
+      "quantidade": "10kg",
+      "inicio": "25/11/2026",
       "fim": ""
     },
     {
@@ -82,6 +88,12 @@
       "nome": "Ração",
       "quantidade": "20kg",
       "inicio": "02/09/2026",
+      "fim": "26/11/2026"
+    }
+    {
+      "nome": "Ração",
+      "quantidade": "20kg",
+      "inicio": "26/11/2026",
       "fim": ""
     }
   ]
